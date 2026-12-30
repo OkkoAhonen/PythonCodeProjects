@@ -1,5 +1,5 @@
 # Python Code Projects
-Harjoitusprojekteja Python-oppimisen tueksi.
+Joitain yksittäisiä vanhoja pieniä n. tunnin projekteja
 
 ## Folder Report
 Ohjelma joka listaa kansion tiedostot ja niiden koot tekstitiedostoon.
